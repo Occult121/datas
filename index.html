@@ -1,0 +1,187 @@
+<html><head> 
+<style> 
+#holder { display : flex; 
+flex-direction :row; 
+background-color :blue; 
+flex-wrap :wrap; 
+justify-content : space-around , space-between; } 
+#holder >div{ background-color :white ; 
+margin:9px; 
+border :9px; } </style> 
+</head> 
+
+<body> 
+<marquee behavior ="scroll" direction ="up"><h1> DATA WAREHOUSE AND DATA MINING </h1></marquee><br> 
+<h2> 
+<nav> 
+<a href="C:\Users\Admin\Downloads\sixes.html#general"> GENERAL INFORMATION </a>| 
+<a href="C:\Users\Admin\Downloads\sixes.html#OLAP"> OLAP </a>| 
+<a href="C:\Users\Admin\Downloads\sixes.html#others"> OTHERS </a>| 
+<a href="C:\Users\Admin\Downloads\sixes.html#datamining"> DATA MINING </a>| 
+</nav> 
+</h2> 
+<br> 
+<div id ="holder"> 
+<div> 
+<section  id ="general"> 
+A data warehouse or dwh perform only query + analysis , dwh is essentially subject oriented – non volatile – integrated – time variant --- historical data ,<br> 
+ advocates BI , the dwh has de normalized tables, can slice + dice data as can roll up data , drill down etc .<br> 
+ dwh can be divided as real time , federated , distributed , examples include : Erwin, cognos , power builder , informatica .<br> 
+ OLAP based on dwh perform faster indexing of precomputed summarized data .<br> 
+ the dwh architecture vests in 3 tier layered architecture and 2 tier architecture types , where in 3 tier dwh architecture has following layers : <br> 
+bottom layer has centralized RDBMS servers and MD DBMS  that have parallel processing , improved scalability ,<br> 
+ middle layer has OLAP servers ,<br> 
+ top layer , users programs that interact with OLAP servers . <br> 
+the dwh conforms to the  standard of knowledge discovery in databases and the ETL configuration that allows data cleaning ,<br> 
+ then removal of noise , data extracted from dwh - a database , extracted data gets transformed , then loaded as initial or incremental or full refresh loads .<br> 
+ due to the above considerations and that data discretization is followed , as is the fact that dealing with discrete or continuous data , follows grouping<br> 
+ of data through classification or predictive analysis , where follows a trend in data patterns etc , thus accounts for the fact<br> 
+ that several enterprises need a data warehouse <br><br> 
+
+ODS or operational data stores that is data marts , subsidiary dwh , more in lines of OLTP, has normalized tables ,<br> 
+ stores transient data , perform only transactions , cannot slice or dice data or roll up, drill down etc <br><br> 
+ETL or extract , transform , load is important preprocessing in case of data staging , data acquisition of a dwh , data mining .<br> 
+ enunciation to ETL is data cleaning that entails noise removal, data is then extracted from dwh -- a database . extracted data is transformed 
+During Load of data , dwh is essentially off –line . 3 types of Load include : initial load , incremental load . full refresh .<br> 
+ incremental load where changes reflected increment wise and initial load , where all tables get a full refresh <br><br> 
+
+
+DWH has a 3 tier layered architecture that has follo-wing layers : <ol type="1"><li>
+Bottom layer --- centralized RDBMS servers and MDDBMS that has parallel processing and improved scalability </li><li>
+Middle layer --- OLAP servers </li><li>
+Top  layer ---- users programs that interact with OLAP servers</li></ol><br> 
+ 
+2 tier dwh architecture where separation of a physical abstraction block occurs from user programs <br><br> 
+
+</section>
+</div> 
+
+
+<div> 
+<section id ="OLAP"> 
+OLAP vs OLTP  database systems :<br><ol type="1"><li> 
+	Olap --- query and analysis , oltp ---- transaction processing</li><li> 
+	Olap --- faster data indexing unlike oltp </li><li>
+	Olap ---- de normalized tables oltp --- normalized tables</li><li> 
+	Olap ---historical data oltp ---- transient data </li><li>
+	Olap --- operational intelligence oltp --- transactions </li><li>
+	Olap --- slice and dice data unlike oltp </li><li>
+	Olap --- roll up data , drill down unlike oltp </li><li>
+	Olap servers ---- ROLAP , MOLAP, HOLAP . ROLAP more scalable , less flexible than MOLAP unlike OLTP </li><li>
+	OLAP examples : Erwin, cognos , power builder , informatica oltp examples : data marts </li><li>
+	OLAP in conformity of FASMI principles unlike OLTP </li></ol> 
+<br> 
+
+OLAP operations on multi dimensional databases include :<br> 
+<table width ="60%" border="1"> 
+<tr> 
+<td> 
+Roll up</td><td> ---- from low - high level abstraction in generalization</td></tr> 
+
+<tr><td> 
+Drill down </td><td>---- from high -- low level abstraction in specialization</td></tr> 
+<tr><td> 
+Slice and dice </td><td>---- perform projection operations on dimensions of data cubes </td></tr> 
+
+
+<tr><td>
+Pivot </td><td>--- rotate and cross – tabulate data</td></tr> 
+<tr><td colspan ="2">  
+Sort data <br>
+Select nominal attributes </td></tr></table> 
+
+
+
+</section></div> 
+
+<div> 
+<section id="others"> 
+meta data or data about data stored in meta data repositories , technical meta data accessed by DBAs , dwh administrators<br> 
+ and programmers and business meta data accessed by end users <br><br> 
+
+spatial databases : derived from geo spatial consortium, used to draw 3d geometric shapes, add onto or modify existing 3d<br> 
+ geometric shapes, observer reference and endowed with 3d indexes as HH Code and Z order <br><br>
+
+ text databases in word documents and text files and respond to Ad hoc queries <br><br> 
+
+
+classification accuracy is determined as ratio of correct no of test cases to sum of all test cases . <br> 
+we can again define accuracy as ratio of true + to sum of true +  , true - , false + , false -. <br> 
+Training set is subset that trains an existing model and test set is subset that tests a trained model.<br> 
+ Precision = true positives / true positives + false positives ,<br> 
+ sensitivity = true positives / true =positives + false negatives ,<br> 
+ F1  score = product of precision and sensitivity / 1 + sum ( precision , sensitivity) <br><br> 
+
+<table width ="60%" border ="1"> 
+<tr><td>
+Minkoski distance --- hybrid distance in N vector normal space and includes Euclidean and Manhattan distances </td></tr><tr><td>
+Euclidean distance --- a linear distance of x1 , y1 and x2 , y2 </td></tr><tr><td>
+Manhattan distance ---- linear distance of x1 , y1 and x2 , y2  at right angles</td></tr></table> 
+<br><br> 
+
+
+nominal attributes : data order is not imp though imp is difference in data intervals e.gs blood collection units <br> 
+
+Ordinal attributes --- data order is important though not important is diference in data intervals e.gs socio economic status <br> 
+
+Interval attributes --- imp is data order and difference in data intervals <br> 
+
+Ratio attributes --- important is data order , difference in data intervals and a 0.0 where 0.0 = none or no data <br> 
+. examples : enzymes , concentrations , temperatures <br><br> 
+
+ a decision tree based on ID3 Algorithm that finds data homogeneity and entropy finds to what extent data Is homogeneous ,<br> 
+ we find entropy from a frequency table . information gain is related to entropy reduction . we can construct a<br> 
+  decision tree by computing information  gain for each variable , summing information gains till a max that causes entropy a min <br><br> 
+
+</section></div> 
+
+<div> 
+<section id ="datamining"> 
+While data mining deals with offline structured text and numeric data where pattern matching ,<br> 
+ web mining deals with online unstructured or semi structured text or numeric data where no patterns matched .<br> 
+ web usage mining where web data stored in web logs , web content mining that deals with semi structured hyper link of www and web structure mining<br> 
+ that deals with page layout of www. Challenges in web mining are data segmentation <br><br> 
+
+
+Types of data mining : <br> 
+1.	Data characterization --- deals with target attributes of a data sample or population <br> 
+2.	Data discrimination ---- deals with target attributes of a data sample against contrary data <br> 
+3.	Association rule mining ---- finds freq patterns and correlated data and uses support endowed with a support count ,<br> 
+ confidence where antecedent follows consequent and general measure lift , that find rule interestingness ,<br> 
+ 0 <lift <1. All strong association  rules are not interesting and correlation does not imply causation., Apriori property <br> 
+states that mean of sum of sequential patterns < sequential subpatterns . apriori algorithm uses join + prune , where in  “join”, link each of k +1<br> 
+ items from  k data to itself thereafter In “prune”, iterates in  k no of passes <br> 
+4.	Classification ---- deals with discrete unordered data and causes grouping of similar data . unlike eager classifiers <br> 
+lazy classifiers = unsupervised learning where target attributes or end result not explicit .<br> 
+ examples of eager classifiers ---- decision trees examples of lazy classifiers --- CBR <br> 
+5.	Regression  ----- based on  examples of past . linear regression finds a straight line between 1 <br> 
+independent predictor variable and 1 dependent response variable, non linear regression finds a quadratic equation between<br> 
+ 2 or more predictors and 1 response variables <br> 
+6.	Clustering --- A hierarchical data decomposition  , agglomerative or divisive or k nearest neighbor classification that work on only labeled data <br> 
+7.	Outliers analysis ----- clustering  is preferred over regression  herein <br><br> 
+</section></div> 
+
+
+</div> 
+<br></body> 
+</html> 
+
+
+ 
+ 
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
